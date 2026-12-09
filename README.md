@@ -92,3 +92,7 @@ Research the rules draw on:
 - Thai looped/loopless reading studies (Punsongserm et al.)
 
 Some specifics are marked in the files as unverified or as practitioner opinion rather than measured research: the rubber-band constant, and which fonts count as overused.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
